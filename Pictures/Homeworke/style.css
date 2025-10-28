@@ -1,0 +1,12 @@
+.image-contaner{
+    width: 250px;
+    height: 350px;
+    overflow: hidden;
+    margin: 50px;
+    border: 1px solid black;
+
+}
+.image-contaner image{
+    width: 300px ;
+    height: auto;
+}
