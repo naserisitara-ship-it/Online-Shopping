@@ -1,0 +1,118 @@
+:root{
+    --color-brand:#C2EFD4;
+    --text-brand:#224f34;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    width:100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    
+    padding: 10px 20px;
+
+
+}
+nav div h1{
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+nav div ul{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+
+}
+nav div ul li{
+    list-style: none;
+}
+nav div ul li a{
+    text-decoration: none;
+    color: black;
+}
+nav div.third-group{
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+div.third-group button{
+    padding: 6px 18px;
+    border: 1px solid;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: transparent;
+}
+div.third-group i{
+    padding: 6px 18px;
+    color:black ;
+}
+div.third-group button:hover{
+    background-color: #C2EFD4;
+    color: black;
+}
+.fa-bars{
+    display: none;
+}
+.showUL{
+    display: none;
+}
+@media(max-width:768){
+    nav{
+
+  
+    padding: 12px 15px;
+
+}
+}
+nav div ul{
+    display: none;
+    
+    
+    
+    
+
+}
+.showX{
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+}
+
+.fa-bars{
+    display: none;
+}
+.showUL{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+    padding-top: 50px;
+    gap: 20px;
+    align-items: center;
+}
+
+
+
+@media(max-width:500px){
+    nav{
+  
+   
+    padding: 1px 14px;
+
+}
+}
+nav div ul{
+    display: none;
+   
+
+}
+

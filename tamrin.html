@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div.container{
+            
+            width: 100%;
+            
+            margin-top: 12px;
+            display: flex;
+            align-items: center;
+        }
+        div.box{
+        padding: 12px;
+        border: 1px solid black;
+        width: 100%;
+        position: relative;
+        z-index: 999px;
+        background-color: brown;
+        
+
+
+        }
+        div.box::before{
+            content: "";
+            position: absolute;
+            z-index: -9;
+            height: 100%;
+            background-color: blue;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%);
+            width: 100%;
+            /* background-image: conic_gradient(blue,black,red) */
+            
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Omnis corporis pariatur accusantium officiis neque amet. Iste rerum temporibus mollitia illo adipisci sequi repudiandae soluta velit accusamus similique, vitae error rem?</p>
+        </div>
+    </div>
+</body>
+</html>
