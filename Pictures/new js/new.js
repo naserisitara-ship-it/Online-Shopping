@@ -31,3 +31,21 @@ if(score>50){
 else{
     console.log("You failed")
 }
+// FUNCTION
+const jm = (a,b)=>a+b;
+ const retu = jm(70,50)
+// function  defulte argument
+function salam(ism="Zahra"){
+    console.log(`Hello how can healpe you? ${ism}`);
+}
+salam()
+// speard oprator
+const j =(...z)=>{
+    let total = 0;
+    for(let i=0; i<9; i++){
+        total= total+z[i];
+
+    }
+    console.log(total);
+}
+j(1,2,3,4,5,6,7,8,9);
