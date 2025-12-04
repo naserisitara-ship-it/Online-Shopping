@@ -1,0 +1,70 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0;
+    font-family: sans-serif;
+}
+.testimonal{
+    width:400px;
+    background-color: #ffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0,1);
+    text-align: center;
+    font-family: sans-serif;
+    margin:18px;
+    gap:10px;
+    display: grid;
+    transform: translate(50%);
+    animation: slidin 5s ease-in-out forwards;
+     
+}
+@keyframes slidin{
+    50%{
+        opacity: 1;
+        transform: translate(0);
+
+    }
+    
+}
+.avater{
+    width: 90px;
+    border-radius:50%;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: left;
+    
+
+}
+.name{
+    font-weight: bold;
+    font-size: 13px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: left;
+    margin-left: 6px;
+}
+.message{
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+    
+}
+.position{
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content:left;
+    margin-left: 6px;
+}
+.stars{
+    color: gold;
+    font-size: 25px;
+    margin-left: auto;
+    display: flex;
+    justify-content:right;
+    margin-bottom: 25px;
+}
